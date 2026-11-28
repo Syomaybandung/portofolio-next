@@ -71,17 +71,23 @@ export default function Home() {
       </div>
 
       <Kartu judul="Keahlian">
-        <div className="grid gap-4 sm:grid-cols-2 md:grid-cols-3">
+        <ul
+          id="daftar-skill"
+          className="grid gap-4 sm:grid-cols-2 md:grid-cols-3"
+        >
           {skills.map((skill) => (
-            <div
+            <li
               key={skill.nama}
               className="rounded-lg border border-gray-200 p-4"
             >
               <h3 className="font-bold text-utama">{skill.nama}</h3>
               <p className="mt-1 text-sm text-gray-600">Level: {skill.level}</p>
-            </div>
+            </li>
           ))}
-        </div>
+        </ul>
+        <p id="jumlah-skill" className="mt-4 text-sm text-gray-700">
+          Jumlah skill: {skills.length}
+        </p>
       </Kartu>
 
       <Kartu judul="Jadwal Belajar">
