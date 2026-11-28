@@ -23,9 +23,17 @@ const rencana = [
 ];
 
 const jadwal = [
-  { hari: "Senin", kegiatan: "HTML dan CSS", waktu: "19.00 - 20.30" },
-  { hari: "Rabu", kegiatan: "JavaScript", waktu: "19.00 - 20.30" },
-  { hari: "Sabtu", kegiatan: "Praktik proyek", waktu: "09.00 - 11.00" },
+  { hari: "Senin", waktu: "17.00 - 19.00", kegiatan: "Membaca ulang modul" },
+  {
+    hari: "Selasa",
+    waktu: "19.00 - 21.00",
+    kegiatan: "Mengerjakan tugas praktik",
+  },
+  {
+    hari: "Kamis",
+    waktu: "13.00 - 15.00",
+    kegiatan: "Merekam video dan menulis laporan",
+  },
 ];
 
 export default function Home() {
@@ -79,19 +87,34 @@ export default function Home() {
       <Kartu judul="Jadwal Belajar">
         <div className="overflow-x-auto">
           <table className="w-full border-collapse text-left">
-            <thead className="border-b border-gray-200">
+            <caption className="mb-2 text-left font-semibold">
+              Jadwal belajar mandiri setiap minggu
+            </caption>
+            <thead>
               <tr>
-                <th className="py-2 pr-4">Hari</th>
-                <th className="py-2 pr-4">Kegiatan</th>
-                <th className="py-2">Waktu</th>
+                <th className="border border-gray-300 bg-utama px-3 py-2 text-white">
+                  Hari
+                </th>
+                <th className="border border-gray-300 bg-utama px-3 py-2 text-white">
+                  Waktu
+                </th>
+                <th className="border border-gray-300 bg-utama px-3 py-2 text-white">
+                  Kegiatan
+                </th>
               </tr>
             </thead>
             <tbody>
               {jadwal.map((item) => (
-                <tr key={item.hari} className="border-b border-gray-100">
-                  <td className="py-3 pr-4">{item.hari}</td>
-                  <td className="py-3 pr-4">{item.kegiatan}</td>
-                  <td className="py-3">{item.waktu}</td>
+                <tr key={item.hari}>
+                  <td className="border border-gray-300 px-3 py-2">
+                    {item.hari}
+                  </td>
+                  <td className="border border-gray-300 px-3 py-2">
+                    {item.waktu}
+                  </td>
+                  <td className="border border-gray-300 px-3 py-2">
+                    {item.kegiatan}
+                  </td>
                 </tr>
               ))}
             </tbody>
