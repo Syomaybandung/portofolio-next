@@ -12,8 +12,8 @@ export default function Hero({ nama, tagline }) {
                 className="rounded-full border-4 border-aksen"
             />
             <div>
-                <h1 className="text-3xl font-bold text-utama">Halo, saya {nama}!</h1>
-                <p className="text-lg text-gray-600">{tagline}</p>  
+                <h1 className="text-3xl font-bold text-utama">Halo, saya {nama}!</h1> 
+                <p className="text-lg text-gray-600">{tagline}</p>
             </div>
         </section>
     );
